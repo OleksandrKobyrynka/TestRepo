@@ -18,8 +18,6 @@
 
             Console.WriteLine(Calculator.Add(20, 30));
             Console.WriteLine(Calculator.Subtract(30, 20));
-            Console.WriteLine(Calculator.Multiply(20, 30));
-            Console.WriteLine(Calculator.Divide(30, 20));
         }
     }
 }
